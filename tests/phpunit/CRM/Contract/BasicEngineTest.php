@@ -96,13 +96,13 @@ class CRM_Contract_BasicEngineTest extends CRM_Contract_ContractTestBase {
     );
 
     $this->assertNotEmpty(
-      'cancel_date should be set after cancellation',
-      $recurringContribution->cancel_date
+      $recurringContribution->cancel_date,
+      'cancel_date should be set after cancellation'
     );
 
     $this->assertNotEmpty(
-      'end_date should be set after cancellation',
-      $recurringContribution->end_date
+      $recurringContribution->end_date,
+      'end_date should be set after cancellation'
     );
 
     // make sure membership_cancellation fields are set
