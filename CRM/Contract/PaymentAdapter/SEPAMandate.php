@@ -244,7 +244,6 @@ class CRM_Contract_PaymentAdapter_SEPAMandate implements CRM_Contract_PaymentAda
         $bank_holidays = (array) Api4\SepaBankHoliday::get(FALSE)
             ->addSelect('bank_holiday_date')
             ->addOrderBy('bank_holiday_date', 'ASC')
-            ->setLimit(25)
             ->execute();
 
         return [
